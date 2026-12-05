@@ -53,7 +53,7 @@ class ShieldPreferencesRepository(private val context: Context) {
             bottomEdgeGuard = prefs[Keys.BOTTOM_EDGE_GUARD] ?: true,
             edgeGuardWidthDp = (prefs[Keys.EDGE_GUARD_WIDTH_DP] ?: 20).coerceIn(8, 48),
             sideGuardHeightPercent = (prefs[Keys.SIDE_GUARD_HEIGHT_PERCENT] ?: 65).coerceIn(30, 90),
-            bottomGuardHeightDp = (prefs[Keys.BOTTOM_EDGE_GUARD_HEIGHT_DP] ?: 24).coerceIn(8, 48)
+            bottomGuardHeightDp = (prefs[Keys.BOTTOM_GUARD_HEIGHT_DP] ?: 24).coerceIn(8, 48)
         )
     }
 
@@ -77,7 +77,7 @@ class ShieldPreferencesRepository(private val context: Context) {
                 bottomEdgeGuard = prefs[Keys.BOTTOM_EDGE_GUARD] ?: true,
                 edgeGuardWidthDp = (prefs[Keys.EDGE_GUARD_WIDTH_DP] ?: 20).coerceIn(8, 48),
                 sideGuardHeightPercent = (prefs[Keys.SIDE_GUARD_HEIGHT_PERCENT] ?: 65).coerceIn(30, 90),
-                bottomGuardHeightDp = (prefs[Keys.BOTTOM_EDGE_GUARD_HEIGHT_DP] ?: 24).coerceIn(8, 48)
+                bottomGuardHeightDp = (prefs[Keys.BOTTOM_GUARD_HEIGHT_DP] ?: 24).coerceIn(8, 48)
             )
             val updated = transform(current)
             prefs[Keys.BLOCK_NOTIFICATIONS] = updated.blockNotifications
@@ -93,7 +93,7 @@ class ShieldPreferencesRepository(private val context: Context) {
             prefs[Keys.BOTTOM_EDGE_GUARD] = updated.bottomEdgeGuard
             prefs[Keys.EDGE_GUARD_WIDTH_DP] = updated.edgeGuardWidthDp.coerceIn(8, 48)
             prefs[Keys.SIDE_GUARD_HEIGHT_PERCENT] = updated.sideGuardHeightPercent.coerceIn(30, 90)
-            prefs[Keys.BOTTOM_EDGE_GUARD_HEIGHT_DP] = updated.bottomGuardHeightDp.coerceIn(8, 48)
+            prefs[Keys.BOTTOM_GUARD_HEIGHT_DP] = updated.bottomGuardHeightDp.coerceIn(8, 48)
         }
     }
 }
