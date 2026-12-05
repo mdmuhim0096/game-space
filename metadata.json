@@ -1,0 +1,6 @@
+{
+  "name": "GameShield",
+  "description": "Universal Android game launcher and distraction blocker with notification, call, gesture, and back-button lock plus one-tap exit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

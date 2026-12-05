@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">GameShield</string>
+    <string name="accessibility_service_label">GameShield Back &amp; Auto-Game Guard</string>
+    <string name="accessibility_service_description">Blocks accidental Back and Recents button presses while Game Mode is active and detects when you open an added game so GameShield turns on automatically.</string>
+    <string name="notification_listener_label">GameShield Notification Blocker</string>
+    <string name="fgs_channel_name">Game Mode Status</string>
+    <string name="fgs_channel_desc">Shows when GameShield is actively protecting your game session and provides a quick Exit button.</string>
+    <string name="nav_arena">Arena</string>
+    <string name="nav_shields">Shields</string>
+    <string name="nav_setup">Setup</string>
+    <string name="exit_game_mode">Exit Game Mode</string>
+    <string name="arm_game_mode">Arm Game Mode</string>
+    <string name="add_games">Add Games</string>
+    <string name="auto_scan_games">Auto-Scan Games</string>
+    <string name="launch_game">Launch</string>
+</resources>
